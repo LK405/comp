@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analizador Léxico Sencillo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Analizador Léxico Sencillo</h1>
+    <p>
+      Ingresa código y presiona <strong>Analizar</strong>. El programa limpiará espacios en blanco,
+      separará tokens y clasificará cada uno según reglas básicas.
+    </p>
+
+    <label for="sourceCode">Código fuente</label>
+    <textarea id="sourceCode" placeholder="Ejemplo:\nif (x >= 10) {\n  return x + 1;\n}"></textarea>
+
+    <div class="actions">
+      <button id="analyzeBtn">Analizar</button>
+      <button id="clearBtn" class="secondary">Limpiar</button>
+    </div>
+
+    <section class="results">
+      <h2>Resultado del análisis</h2>
+      <p id="summary"></p>
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Token</th>
+              <th>Tipo</th>
+            </tr>
+          </thead>
+          <tbody id="tokensTableBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
